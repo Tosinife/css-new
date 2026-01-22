@@ -1,0 +1,77 @@
+.container{
+    border: 3px solid black;
+    display:flex;
+    height: 200px;
+    position: relative;
+   /* flex-direction: row;
+    flex-wrap: wrap;
+    flex-flow: row wrap-reverse;*/
+}
+
+/*display flex changes the direction of your item from vertical to horizontal*/
+/*the flex flow is a combination of both flex direction and flex wrap*/ 
+/* note that ORDER will not funtion if your flex option is on, so always remember to comment it*/
+.flex-item{
+    padding: 10px;
+    color: white;
+    margin: 10px;
+    height: 100px;
+    line-height: 75px;
+}
+
+.item-1{
+    background-color: red;
+    order: 1;
+    flex-grow: 1;
+}
+/*flew grow will increase the size of your box while fex shrink will make it smaller*/
+/*flex shrink and flex grow cannot be todether as one component*/
+.item-2{
+    background-color: orange;
+    order: 5;
+    flex-shrink: 5;
+    align-self:center ;
+    /*aling sef: center to the center, flex start to the top, flex end to the bottom. aling self is to align containers individually*/
+}
+/*order is just as its name implies*/
+.item-3{
+    background-color: yellow;
+    order: 7;
+    flex-grow: 3;
+    flex-basis: 200px;
+}
+
+/*flex basis will fix a permanent size to our box, while the other boxes shares whats left irrespective of rlex grow or shrink*/
+.item-4{
+    background-color: green;
+    order: -2;
+    flex-grow: 1;
+}
+/* you can always put the order in negative direction which will bring it ot the front because minus comes before plus*/
+.item-5{
+    background-color: blue;
+}
+
+.item-6{
+    background-color: indigo;
+}
+
+.item-7{
+    background-color: violet;
+}
+
+.item-8{
+    background-color: black;
+}
+
+.item-9{
+    background-color: rgb(80, 22, 22);
+}
+
+.item-10{
+    background-color: rgb(209, 43, 71);
+}
+
+a href{
+    color: orange;
+}

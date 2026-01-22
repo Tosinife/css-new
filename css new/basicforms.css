@@ -1,0 +1,37 @@
+.image-wrapper{
+    display: flex;
+    justify-content: center;
+}
+.image-wrapper img{
+    width: 150px;
+    height: 150px;
+}
+
+h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgba(187, 128, 2, 0.89);
+}
+
+input{
+padding:  2px 10px;
+}
+
+.label-container{
+    display: flex;
+}
+
+.lastname{
+    margin-left: 40px;
+}
+
+.email{
+    margin-top: 20px;
+}
+
+button{
+    background-color: black;
+    color: white;
+    margin-top: 15px;
+    border-radius: 5px;
+    padding: 10px 30px;
+}

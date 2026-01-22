@@ -1,0 +1,77 @@
+body{
+    background-image: url("./image/pexels-photo-2101187.jpeg");
+    background-color: hsl(0, 100%,74%);
+    color: rgba(15, 15, 15, 0.671);
+}
+.gen-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 7%;
+}
+
+.right form{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(235, 151, 151);
+    padding: 15px 30px;
+    width: 70%;
+    border-radius: 10px;
+}
+form input{
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-width: 1.5px;
+    border-radius: 5px;
+}
+form button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-family: "poppins";
+    font-weight: 700;
+    color: wheat;
+    background-color: hsl(154, 59%, 51%);
+    border: none;
+}
+
+.left{
+    margin-right: 70px;
+}
+h1{
+    font-size: 50px;
+    font-weight: 700px;
+}
+
+.toptext{
+    background-color: hsl(305, 68%, 67%);
+    text-align: center;
+    width: 70%;
+    padding: 15px 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.try{
+    font-weight: 700px;
+}
+
+form span{
+    color: hsl(246,25%,77%);
+    width: 100%;
+    font-size: xx-small;
+    font-size: 10px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.right{
+    width: 50%;
+}
+.left{
+    margin-left: 10%;
+}
+
+.terms{
+    color: hsl(0, 89%, 43%);
+}
